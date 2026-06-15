@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Ordinateur",
+    "description": "PC",
+    "price": 700000.0,
+    "quantity": 2,
+    "createdAt": "2026-06-15T06:13:54.167557Z"
+  },
+  {
+    "id": 2,
+    "name": "Stylo",
+    "description": "Sert à ecrire",
+    "price": 2000.0,
+    "quantity": 14,
+    "createdAt": "2026-06-15T12:44:36.944261Z"
+  }
+]
