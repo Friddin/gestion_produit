@@ -69,7 +69,11 @@ application/
    ```bash
    python app/main.py
    ```
-   Le backend s'exécutera généralement sur `http://localhost:5000`
+   ou 
+   ```bash
+   uvicorn app.main:app --reload
+   ```
+   Le backend s'exécutera généralement sur `http://localhost:8000`
 
 ### Frontend (React + TypeScript)
 
